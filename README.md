@@ -12,7 +12,7 @@ From-scratch Python implementations of core numerical analysis algorithms using 
   * `regula_falsi.py` — Regula-Falsi (False-Position) bracketing method
 * **Interpolation (`interpolation/`)**
   * `lagrange_interpolation.py` — Lagrange polynomial interpolation with data-point plotting
-* **Numerical Integration (`integration/`)**
+* **Numerical Integration (`numerical_integration/`)**
   * `numerical_integration.py` — Trapezoidal Rule, Simpson's 1/3 Rule, and Simpson's 3/8 Rule
 
 ## Setup & Usage
